@@ -18,8 +18,8 @@ may use this switch.
 
 GPIO PH7 that is part of the expansion connector P1 is unused and may be used for this purpose.
 
-[[/docs/images/exp_headers_einsy_rambo.png|Expansion connector]]
-[[/docs/images/exp_headers_2_einsy_rambo.png|Connector layout]]
+[[/images/exp_headers_einsy_rambo.png|Expansion connector]]
+[[/images/exp_headers_2_einsy_rambo.png|Connector layout]]
 
 # MK3 logic board
 - [Einsy RAMBo](https://help.prusa3d.com/article/einsy-rambo-electronics-wiring-mk3-mk3s-mk3s_2107#electronics-wiring)
